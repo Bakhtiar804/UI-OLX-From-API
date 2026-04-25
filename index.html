@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <div class="olx">
+                <nav class="olx">
+                    <a href="index.html" id="font-size">Olx</a>
+                    <div class="header-image1">
+                        <img src="https://www.olx.com.pk/assets/iconMotors.6bf280165e43e55b173d0a53551e2bfb.png"
+                            style="height: 35px;width: 70px;cursor: pointer;" alt="">
+                        <a href="https://www.linkedin.com/mynetwork/grow/">Motors</a>
+                    </div>
+                    <div class="header-image2">
+                        <img src="https://www.olx.com.pk/assets/iconProperty.d09c6d2e3621f900c17c9e8330a1a37b.png"
+                            style="height: 35px;width: 70px;cursor: pointer;" alt="">
+                        <a href="">Propety</a>
+                    </div>
+                </nav>
+            </div>
+            <div>
+                <nav class="login">
+                    <div><a href="">Login</a></div>
+                    <div class="sell-btn">
+                        <button>
+                            <div class="plus-btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="size-6"
+                                    style="height: 20px;width: 20px;">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                                </svg>
+                                <span>Sell</span>
+                            </div>
+
+                        </button>
+
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <div class="inputs">
+            <div class="inp1">
+                <select class="country-select">
+                    <option value="">Select Country</option>
+                    <option value="pakistan" selected>🇵🇰 Pakistan</option>
+                    <option value="india">🇮🇳 India</option>
+                    <option value="usa">🇺🇸 USA</option>
+                    <option value="uk">🇬🇧 UK</option>
+                    <option value="china">🇨🇳 China</option>
+                    <option value="turkey">🇹🇷 Turkey</option>
+                </select>
+            </div>
+            <div class="inp2">
+                <div><input type="text" placeholder="Find Cars,Mobile Phone & more....."></div>
+                <div>
+                    <button id="search-button"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke-width="1.5" stroke="currentColor" class="size-6" style="height: 20px;width: 25px;">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                        </svg>
+                        <span id="search-color"> Search</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    
+    </header>
+    <main>
+        <div class="second-nav">
+            <nav class="second-nav">
+                <div class="flex"><a id="font">All Categories</a><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 20 20" fill="currentColor" class="size-5" style="height: 30px;width: 40px;"
+                        id="font">
+                        <path fill-rule="evenodd"
+                            d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z"
+                            clip-rule="evenodd" />
+                    </svg></div>
+
+                <a href="">Mobile Phones</a>
+                <a href="">Cars</a>
+                <a href="">Motorcycles</a>
+                <a href="">Houses</a>
+                <a href="">Video Audio</a>
+                <a href="">Tablets</a>
+                <a href="">Land&Plot</a>
+            </nav>
+        </div>
+        <div class="realme-img">
+            <img src="	https://images.olx.com.pk/thumbnails/580172027-800x600.webp"
+                style="margin-top: 40px;cursor: pointer;" alt="">
+        </div>
+        <div class="currency-img">
+            <img src="	https://images.olx.com.pk/thumbnails/577809310-800x600.webp" alt="">
+        </div>
+        <div class="cards">
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/mobiles.73f961c6ad58605c032eb7c2cf12aeaa.png" alt="">
+                <br><span>Mobiles</span>
+            </div>
+            <div class="card-1">
+                <img src="data:image/png;base64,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"
+                    alt="">
+                <br><span>Cars</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/property-for-sale.69b01e8dafc182fa3bd469d0ed4fc801.png" alt="">
+                <br><span>Property for Sale</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/property-for-rent.49f99cc528b9b88da4f33fbe1f0b3346.png" alt="">
+                <br><span>Property for Rent</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/bikes.0a5064ae987f3bd72801b7bc2c3b6e02.png" alt="">
+                <br><span>Bikes</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/business-industrial-agriculture.2ec28979a1bde0183c777a0ce51b37c6.png"
+                    alt="">
+                <br><span>Business,Industrial...</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/electronics-home-appliances.0a30101e6fd7d9ccc8cd6b85b9b44cee.png"
+                    alt="">
+                <br><span>Electronics & Home</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/services.23d8eb1535f319324813848887961a59.png" alt="">
+                <br><span>Services</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/jobs.dc882b8ff65e94850cc12f5abd605420.png" alt="">
+                <br><span>Jobs</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/animals.476fa9caaf88a12dfbcd6db4c8c6f17a.png" alt="">
+                <br><span>Animals</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/fashion-beauty.6ef7c1f060c92b55a6b28bfcfb16a1d2.png" alt="">
+                <br><span>Fashion & Beauty</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/furniture-home-decor.47a1998de5f4a8a9e84702dcb40bb313.png"
+                    alt="">
+                <br><span>Furniture</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/books-sports-hobbies.9406daf905b451fa283048652f414054.png"
+                    alt="">
+                <br><span>Books</span>
+            </div>
+            <div class="card-1">
+                <img src="https://www.olx.com.pk/assets/kids.5de42a58bc91f81fa22ccc401d7ac285.png" alt="">
+                <br><span>Kids</span>
+            </div>
+        </div>
+        <hr style="margin-top: 40px;">
+
+                                        <!-- Api Div here  -->
+
+      <div id="product-container" class="container"></div>
+
+
+    </main>
+    <!-- <hr style="margin-top: 30px;margin-bottom: 30px;"> -->
+    <footer>
+        <div class="foot-img">
+            <img src="	https://tpc.googlesyndication.com/simgad/15791091611805134699" alt="">
+        </div>
+        <div class="foot-ad">
+            <div>
+                <h1 style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Find amazing deals on the go.
+                    <br>
+                    <span style="color: #3A77FF;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;"> Download
+                        OLX app now!</span>
+                </h1>
+            </div>
+            <div>
+                <img src="	https://www.olx.com.pk/assets/olx-mobile-app.dfa5b83f01c6e269aca19a3faff716a6.webp"
+                    style="height: 160px;width: 220px;" alt="">
+            </div>
+            <div class="app-store">
+                <div><img
+                        src="https://www.olx.com.pk/assets/iconAppStoreEN_noinline.a731d99c8218d6faa0e83a6d038d08e8.svg"
+                        alt=""></div>
+                <div><img
+                        src="https://www.olx.com.pk/assets/iconGooglePlayEN_noinline.9892833785b26dd5896b7c70b089f684.svg"
+                        alt=""></div>
+                <div><img
+                        src="https://www.olx.com.pk/assets/iconAppGallery_noinline.6092a9d739c77147c884f1f7ab3f1771.svg"
+                        alt=""></div>
+            </div>
+        </div>
+        <hr style="margin-top: 30px;">
+        <div class="foot-cont">
+            <div class="Popular">
+                <h2>Popular Categories</h2>
+                <a href="">Cars</a><br><br>
+                <a href="">Flat for rent</a><br><br>
+                <a href="">Mobile phones</a><br><br>
+                <a href="">Jobs</a>
+
+            </div>
+            <div class="Popular">
+                <h2>Trending Searches</h2>
+                <a href="">Bikes</a><br><br>
+                <a href="">Watches</a><br><br>
+                <a href="">Books</a><br><br>
+                <a href="">Jobs</a>
+
+            </div>
+            <div class="Popular">
+                <h2>About Us</h2>
+                <a href="">OLX Blog</a><br><br>
+                <a href="">Contact Us</a><br><br>
+                <a href="">OLX For Business</a><br><br><br>
+
+
+            </div>
+            <div class="Popular">
+                <h2>OLX</h2>
+                <a href="">Help</a><br><br>
+                <a href="">Site map</a><br><br>
+                <a href="">Terms of use</a><br><br>
+                <a href="">Privacy Policy</a>
+
+            </div>
+            <div class="social-icons">
+                <h2 >Follow Us </h2>
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M39.5 20a19.5 19.5 0 1 0-39 0 19.5 19.5 0 0 0 39 0z" stroke="currentColor"
+                        stroke-linejoin="bevel"style="margin-bottom: 80px;" ></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M24.17 11.67h-8.34a4.17 4.17 0 0 0-4.16 4.16v8.34a4.17 4.17 0 0 0 4.16 4.16h8.34a4.17 4.17 0 0 0 4.16-4.16v-8.34c0-2.3-1.86-4.16-4.16-4.16zm0 1.66a2.5 2.5 0 0 1 2.5 2.5v8.34a2.5 2.5 0 0 1-2.5 2.5h-8.34a2.5 2.5 0 0 1-2.5-2.5v-8.34a2.5 2.5 0 0 1 2.5-2.5h8.34zM20 15.83a4.17 4.17 0 1 0 0 8.34 4.17 4.17 0 0 0 0-8.34zm0 1.67a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zm4.45-1.12a.83.83 0 1 0 0-1.66.83.83 0 0 0 0 1.66z"
+                        fill="currentColor"></path>
+                </svg>
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M39.5 20a19.5 19.5 0 1 0-39 0 19.5 19.5 0 0 0 39 0z" stroke="currentColor"
+                        stroke-linejoin="bevel"style="margin-bottom: 80px;"></path>
+                    <path
+                        d="M24.54 14h2.25l-4.9 5.61 5.77 7.64h-4.52l-3.55-4.63-4.05 4.63h-2.25l5.25-6L13 14h4.64l3.2 4.23 3.7-4.23zm-.78 11.9H25l-8.04-10.62h-1.34l8.13 10.63z"
+                        fill="currentColor"></path>
+                </svg>
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M39.5 20a19.5 19.5 0 1 0-39 0 19.5 19.5 0 0 0 39 0z" stroke="currentColor"
+                        stroke-linejoin="bevel"style="margin-bottom: 80px;"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M20 11.67a8.36 8.36 0 0 0-8.33 8.38 8.37 8.37 0 0 0 7.03 8.28v-5.86h-2.12v-2.42h2.12V18.2c0-2.1 1.24-3.26 3.15-3.26.9 0 1.86.17 1.86.17v2.06h-1.05c-1.04 0-1.36.65-1.36 1.3v1.58h2.31l-.37 2.42H21.3v5.86a8.37 8.37 0 0 0 7.03-8.28A8.36 8.36 0 0 0 20 11.67z"
+                        fill="currentColor"></path>
+                </svg>
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M39.5 20a19.5 19.5 0 1 0-39 0 19.5 19.5 0 0 0 39 0z" stroke="currentColor"
+                        stroke-linejoin="bevel"style="margin-bottom: 80px;"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M24.17 11.67h-8.34a4.17 4.17 0 0 0-4.16 4.16v8.34a4.17 4.17 0 0 0 4.16 4.16h8.34a4.17 4.17 0 0 0 4.16-4.16v-8.34c0-2.3-1.86-4.16-4.16-4.16zm0 1.66a2.5 2.5 0 0 1 2.5 2.5v8.34a2.5 2.5 0 0 1-2.5 2.5h-8.34a2.5 2.5 0 0 1-2.5-2.5v-8.34a2.5 2.5 0 0 1 2.5-2.5h8.34zM20 15.83a4.17 4.17 0 1 0 0 8.34 4.17 4.17 0 0 0 0-8.34zm0 1.67a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zm4.45-1.12a.83.83 0 1 0 0-1.66.83.83 0 0 0 0 1.66z"
+                        fill="currentColor"></path>
+                </svg>
+            </div>
+        </div>
+        <div class="end">
+            <h5><span style="font-size: 20px;">Classifieds in Pakistan.</span><span style="font-size: 16px;">© 2006 – 2025 OLX</span></h5>
+        </div>
+    </footer>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>

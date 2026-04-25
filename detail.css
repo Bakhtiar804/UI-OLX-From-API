@@ -1,0 +1,157 @@
+:root {
+    --olx-teal: #002f34;
+    --olx-blue: #3a77ff;
+    --bg-gray: #f2f4f5;
+}
+
+body {
+    background-color: var(--bg-gray);
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.olx-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 15px;
+}
+
+/* Image Viewer Section */
+.image-viewer {
+    background: #000;
+    height: 450px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-viewer img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.featured-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ffce32;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* Info Cards */
+.info-section, .seller-card, .details-box, .description-box {
+    background: #fff;
+    border: 1px solid #ebedee;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.price-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-price {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--olx-teal);
+}
+
+.product-title {
+    font-size: 20px;
+    color: #002f34;
+    margin: 10px 0;
+    font-weight: 400;
+}
+
+/* Details Grid Like Image */
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    background: #f8f9fa;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.detail-item span { color: #707b7e; }
+
+/* Sidebar & Buttons */
+.btn-phone {
+    width: 100%;
+    background: var(--olx-teal);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.btn-chat {
+    width: 100%;
+    background: white;
+    color: var(--olx-teal);
+    border: 2px solid var(--olx-teal);
+    padding: 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.seller-avatar {
+    width: 50px;
+    height: 50px;
+    background: #cef5e4;
+    color: #002f34;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.seller-header {
+    display: flex;
+    align-items: center;
+}
+
+.back-btn {
+    width: 100%;
+    margin-top: 30px;
+    background: none;
+    border: 1px solid #ccc;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 800px) {
+    .olx-container {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,630 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    border-bottom: 1px solid rgb(97, 97, 97);
+padding-bottom: 20px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #EBF1FF;
+    padding: 13px 13px;
+}
+
+.olx {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 15px;
+    margin-left: 20px;
+}
+
+.olx a {
+    text-decoration: none;
+    color: black;
+    font-size: 23px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.olx a:hover {
+    color: #3A77FF;
+}
+
+.olx a:focus {
+    color: #3A77FF;
+}
+
+.olx a:active {
+    color: #3A77FF;
+    font-size: 30px;
+}
+
+.header-image1 {
+    display: flex;
+    align-items: center;
+    margin-right: 16px;
+}
+
+.header-image2 {
+    display: flex;
+    align-items: center;
+    margin-right: 19px;
+}
+
+#font-size {
+    font-size: 35px;
+    font-weight: 800;
+    margin-right: 19px;
+    color: #3A77FF;
+}
+
+.login {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 30px;
+}
+
+.login a {
+    text-decoration: underline;
+    text-underline-offset: 7px;
+    color: black;
+    font-size: 23px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.login a:hover {
+    text-decoration: none;
+
+}
+
+.sell-btn {
+    background-image: url('	https://www.olx.com.pk/assets/iconSellBorder_noinline.d9eebe038fbfae9f90fd61d971037e02.svg');
+    /* apni image ka path do */
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 110px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button {
+    border: none;
+    background-color: white;
+    overflow: hidden;
+    border-radius: 30px;
+}
+
+.plus-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.plus-btn span {
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.inputs {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 16px;
+}
+
+#search-button {
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    background-color: #002F34;
+    border-radius: 0px;
+    height: 48px;
+    width: 100px;
+    border: none;
+}
+
+#search-color {
+    color: white;
+}
+
+#search-button svg {
+    color: white;
+}
+.country-select{
+     width: 350px;
+    height: 44px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding-left: 20px;
+    font-size: 15px;
+    padding-right: 10px;
+}
+
+.inp1 input {
+    width: 350px;
+    height: 44px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding-left: 20px;
+    font-size: 15px;
+
+}
+
+input:hover {
+    border-color: #3A77FF;
+}
+
+.inp2 {
+    display: flex; /* Elements ko ek line mein laane ke liye */
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    overflow: hidden;
+    width: 700px; /* Desktop width */
+}
+
+/* Input container ko flex-grow dena taake wo bachi hui jagah lele */
+.inp2 div:first-child {
+    flex-grow: 1;
+}
+
+.inp2 input {
+    width: 100%; /* Ab ye container ki poori width lega */
+    height: 44px;
+    border: none;
+    padding-left: 16px;
+    font-size: 15px;
+    font-weight: 500;
+    outline: none; /* Focus par blue border hatane ke liye */
+}
+
+#search-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #002F34;
+    height: 48px;
+    width: 100px;
+    border: none;
+    cursor: pointer;
+    border-radius: 0; /* Corner roundness hatane ke liye taake div se match kare */
+    flex-shrink: 0; /* Button ko chota hone se rokne ke liye */
+}
+
+/* Hover effect */
+.inp2:hover {
+    border-color: #3A77FF;
+}
+
+.second-nav {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 25px;
+    gap: 16px;
+}
+
+.second-nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.second-nav a:hover {
+    color: #3A77FF;
+    cursor: pointer;
+}
+
+#font {
+    font-size: 25px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#font:hover {
+    color: black;
+}
+
+.flex {
+    display: flex;
+    align-self: center;
+}
+
+.currency-img {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.currency-img img {
+    border-radius: 10px;
+}
+
+/* cards section */
+.card-1 img {
+    height: 120px;
+    width: 120px;
+}
+
+.card-1 span {
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.card-1 {
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 40px;
+    cursor: pointer;
+    gap: 35px;
+}
+
+.mobile-cards {
+    display: flex;
+    justify-content: space-around;
+    gap: 0px;
+    align-items: center;
+    overflow: hidden;
+
+
+
+}
+
+
+
+:root {
+  --primary: #6366f1; /* Modern Indigo */
+  --secondary: #64748b;
+  --success: #10b981;
+  --bg-color: #f8fafc;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --card-bg: #ffffff;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 60px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  /* Soft, layered shadow for depth */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-desc {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  height: 45px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.price {
+  font-size: 1.25rem;
+  color: var(--text-main);
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.buy {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.39);
+}
+
+.buy:hover {
+  background: #4f46e5;
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.23);
+}
+
+.view {
+  background: #f1f5f9;
+  color: var(--text-main);
+}
+
+.view:hover {
+  background: #e2e8f0;
+}
+
+
+.mobile-row {
+    object-fit: cover;
+   
+}
+
+.mobile-row img {
+    object-fit: cover;
+    height: 230px;
+    width: 260px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.mobile-row span{
+    cursor: pointer;
+}
+.mobile-row figcaption{
+    cursor: pointer;
+}
+footer{
+    background-color: #F2F4F5 ;
+}
+.foot-img{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    margin-top: 30px;
+    background-color: white;
+   padding-bottom: 20px;
+}
+.app-store{
+    display: flex;
+    align-items: center;
+    gap: 0px;
+}
+.app-store img{
+    height: 50px;
+    width: 140px;
+}
+.foot-ad{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40px;
+    background-color: #F2F4F5;
+}
+.Popular a{
+    text-decoration: none;
+    color: rgb(80, 80, 80);
+}
+.foot-cont{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #F2F4F5;
+    padding-bottom: 20px;
+}
+.social-icons{
+    padding-bottom: 80px;
+}
+.end{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    background-color: #002F34;
+    margin: 0px;
+    color: white;
+}
+.end h5{
+    padding-right: 10px;
+}
+select:hover{
+    border-color: #3A77FF;
+}
+
+
+
+
+
+
+
+/* Media Query for Mobile Devices (425px and below) */
+@media screen and (max-width: 425px) {
+    
+    /* 1. Header & Navigation */
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .olx {
+        margin-left: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #font-size {
+        font-size: 28px;
+        margin-right: 10px;
+    }
+
+    .header-image1, .header-image2 {
+        margin-right: 8px;
+    }
+
+    .login {
+        margin-right: 0;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .inputs {
+        flex-direction: column;
+        padding: 0 10px;
+    }
+
+    .inp1, .country-select {
+        width: 100% !important;
+        margin-bottom: 10px;
+    }
+
+    .inp2 {
+        width: 100%; /* Mobile par poori screen cover karega */
+    }
+    
+    .inp2 input {
+        font-size: 13px; /* Choti screen ke liye font thoda chota */
+    }
+
+    #search-button {
+        width: 80px; /* Mobile par button thoda chota */
+    }
+
+    /* 3. Second Navigation (Categories) */
+    .second-nav {
+        margin-left: 10px;
+        overflow-x: auto; /* Allows side-scrolling for categories */
+        white-space: nowrap;
+        padding-bottom: 10px;
+    }
+
+    .second-nav a {
+        font-size: 14px;
+    }
+
+    /* 4. Banner Images */
+    .realme-img img, 
+    .currency-img img,
+    .foot-img img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* 5. Category Cards */
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .card-1 img {
+        height: 80px;
+        width: 80px;
+    }
+
+    .card-1 span {
+        font-size: 16px;
+    }
+
+    /* 6. Product Container (API Div) */
+    .container {
+        grid-template-columns: 1fr; /* Stack product cards vertically */
+        padding: 20px;
+    }
+
+    /* 7. Footer Ads Section */
+    .foot-ad {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .foot-ad h1 {
+        font-size: 1.2rem;
+    }
+
+    .app-store {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* 8. Footer Links */
+    .foot-cont {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .Popular {
+        width: 100%;
+    }
+
+    .social-icons {
+        padding-bottom: 20px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .end h5 {
+        text-align: center;
+        padding: 10px;
+        width: 100%;
+    }
+}
